@@ -1,0 +1,4 @@
+org/example/gui/WindowApp.class
+org/example/console/ConsoleApp.class
+org/example/core/DataProcessor.class
+org/example/core/FileUtils.class
